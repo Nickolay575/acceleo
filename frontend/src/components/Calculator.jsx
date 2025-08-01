@@ -79,9 +79,9 @@ const Calculator = () => {
   const setDefaultValues = () => {
     setInputs({
       priceInCny: '100',
-      exchangeRate: '130',
+      exchangeRate: '70',
       weight: '2',
-      deliveryPricePerKg: '800',
+      deliveryPricePerKg: '2050',
       markup: '20'
     });
   };

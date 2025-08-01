@@ -47,8 +47,8 @@ export const mockCalculatorData = {
 
   // Settings that could be saved/loaded from backend
   userPreferences: {
-    defaultExchangeRate: 130,
-    defaultDeliveryRate: 800,
+    defaultExchangeRate: 70,
+    defaultDeliveryRate: 2050,
     defaultMarkup: 20,
     lastUsedValues: null
   }

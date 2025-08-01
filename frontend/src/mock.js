@@ -66,7 +66,7 @@ export const mockAPI = {
   getExchangeRate: async () => {
     // Simulate fetching current exchange rate
     await new Promise(resolve => setTimeout(resolve, 300));
-    return { rate: 130.45, timestamp: new Date() };
+    return { rate: 70.25, timestamp: new Date() };
   },
   
   getUserPreferences: async () => {

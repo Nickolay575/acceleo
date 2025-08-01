@@ -167,7 +167,7 @@ const Calculator = () => {
                 <Input
                   id="deliveryPricePerKg"
                   type="text"
-                  placeholder="800"
+                  placeholder="2050"
                   value={inputs.deliveryPricePerKg}
                   onChange={(e) => handleInputChange('deliveryPricePerKg', e.target.value)}
                   className="bg-gray-700 border-gray-600 text-white placeholder-gray-400 focus:border-blue-400"

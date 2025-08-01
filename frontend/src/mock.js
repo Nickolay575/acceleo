@@ -14,17 +14,17 @@ export const mockCalculatorData = {
     {
       input: {
         priceInCny: 100,
-        exchangeRate: 130,
+        exchangeRate: 70,
         weight: 2,
-        deliveryPricePerKg: 800,
+        deliveryPricePerKg: 2050,
         markup: 20
       },
       expected: {
-        productCostInTenge: 13000,
-        deliveryCost: 1600,
-        subtotal: 14600,
-        markupAmount: 2920,
-        totalCost: 17520
+        productCostInTenge: 7000,
+        deliveryCost: 4100,
+        subtotal: 11100,
+        markupAmount: 2220,
+        totalCost: 13320
       }
     },
     {

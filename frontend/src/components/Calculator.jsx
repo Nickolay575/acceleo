@@ -139,7 +139,7 @@ const Calculator = () => {
                 <Input
                   id="exchangeRate"
                   type="text"
-                  placeholder="130"
+                  placeholder="70"
                   value={inputs.exchangeRate}
                   onChange={(e) => handleInputChange('exchangeRate', e.target.value)}
                   className="bg-gray-700 border-gray-600 text-white placeholder-gray-400 focus:border-blue-400"
